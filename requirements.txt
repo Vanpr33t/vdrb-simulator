@@ -1,0 +1,10 @@
+# Core scientific and visualization stack
+numpy>=1.24.0
+matplotlib>=3.8.0
+
+# Optional: for unit testing
+pytest>=7.0.0
+
+# Optional: for quantum comparison (if you plan to integrate with real qubit simulations later)
+qiskit>=2.0.0
+qiskit-aer>=0.14.0
